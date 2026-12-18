@@ -1,0 +1,11 @@
+# niklas-brandt local ignores (d57bf5)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.mypy_cache/
+coverage.xml
